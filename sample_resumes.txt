@@ -1,0 +1,7 @@
+Python developer with experience in machine learning, data analysis, pandas, numpy and scikit learn.
+
+Java developer with strong knowledge of DSA, OOPs, Spring Boot and SQL.
+
+Data scientist skilled in Python, machine learning, deep learning, NLP and data visualization.
+
+Frontend developer with experience in HTML, CSS, JavaScript and React.
